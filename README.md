@@ -54,7 +54,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 - 🎙️ **[stfu](https://github.com/horizzon3507/stfu)** `CLI` — Kill switch for all microphones: Rust CLI for PipeWire/WirePlumber
 - 🔄 **[handoff](https://github.com/horizzon3507/handoff)** `CLI` — Send files between devices over local Wi-Fi
 - 🚩 **[nationfetch](https://github.com/horizzon3507/nationfetch)** `CLI` — neofetch-style country info in the terminal: flag art side-by-side with data, in Rust
-- 🔑 **[agk-reborn](https://github.com/horizzon3507/agk-reborn)** — Multi-account manager for the Antigravity CLI: capture, switch, and monitor Google accounts
+- 🔑 **[agk-reborn](https://github.com/horizzon3507/agk-reborn)** `CLI` — Multi-account manager for the Antigravity CLI: capture, switch, and monitor Google accounts
 
 ### AUR Packages
 
