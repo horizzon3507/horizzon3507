@@ -60,7 +60,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 - 📦 **[synara-aur](https://aur.archlinux.org/packages/synara)** `GUI` — Unofficial AUR package for [Synara](https://trysynara.com) (AppImage)
 - 📦 **[fluxter-aur](https://aur.archlinux.org/packages/fluxter)** `CLI` — Unofficial AUR package for [fluxter](https://github.com/AIVirtuoso/fluxter), the TUI Fluxer client
-- 📦 **[tardigrade-aur](https://aur.archlinux.org/packages/tardigrade)** — Unofficial AUR package for [tardigrade](https://github.com/smoothyy3/tardigrade), the self-healing terminal creature
+- 📦 **[tardigrade-aur](https://aur.archlinux.org/packages/tardigrade)** `CLI` — Unofficial AUR package for [tardigrade](https://github.com/smoothyy3/tardigrade), the self-healing terminal creature
 
 ### Experiments & Personal
 
