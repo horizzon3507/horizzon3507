@@ -45,7 +45,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 - 🔗 **[skillsync](https://github.com/horizzon3507/skillsync)** `CLI` — One skill store, symlinked into every agent harness
 - 🪄 **[SkillsByHory](https://github.com/horizzon3507/SkillsByHory)** `CLI` — Agent skills by Hory: atomic commits, stacked PRs, scoped issues, versioning
 - 🔦 **[flashlog](https://github.com/horizzon3507/flashlog)** `CLI` — Highlights errors, secrets, and stack traces in terminal output
-- 📊 **[usagenometer](https://github.com/horizzon3507/usagenometer)** — AI usage meters in the terminal (`usg`)
+- 📊 **[usagenometer](https://github.com/horizzon3507/usagenometer)** `CLI` — AI usage meters in the terminal (`usg`)
 - 🪦 **[github-graveyard](https://github.com/horizzon3507/github-graveyard)** — Finds abandoned open-source projects worth reviving
 
 ### Linux / System Utilities
