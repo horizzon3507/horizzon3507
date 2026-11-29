@@ -64,7 +64,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 ### Experiments & Personal
 
-- 📝 **[HoryNotes](https://github.com/horizzon3507/HoryNotes)** — Floating ✦ quick-note bubble for Linux: local-first, PyQt6
+- 📝 **[HoryNotes](https://github.com/horizzon3507/HoryNotes)** `GUI` — Floating ✦ quick-note bubble for Linux: local-first, PyQt6
 - 🏷️ **[dominômetro](https://dominios.hory.one)** — Domain price comparator for Brazil — live RDAP/DNS availability, IOF + câmbio baked in
 - 🧭 **[exitq](https://github.com/horizzon3507/exitq)** — Extract CopyQ backups into ordered files
 
