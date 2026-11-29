@@ -19,7 +19,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 - ✍️ **[abstract](https://github.com/fireflylabss/abstract)** — native Markdown notes editor built on Rust + GPUI
 - 🎵 **[stillmusic](https://github.com/horizzon3507/stillmusic)** — black-and-white MPV CLI music player
-- 📊 **[usagenometer](https://github.com/horizzon3507/usagenometer)** — AI usage meters in the terminal (+ beta GNOME Shell companion)
+- 🪄 **[skills](https://github.com/horizzon3507/skills)** — Agent skills by Hory: atomic commits, stacked PRs, scoped issues, versioning
 - <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://github.com/horizzon3507/ace)** — all-in-one Fluxer bot: moderation, info cards, per-server prefix
 
 ## Current Projects
