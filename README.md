@@ -74,7 +74,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 <summary>Superseded & archived (aire, opsh)</summary>
 
 - ✍️ **[aire](https://github.com/fireflylabss/aire)** `Web` — Writing without distractions (deprecated)
-- 🧭 **[opsh](https://github.com/fireflylabss/opsh)** — Small local-first shell in Rust (archived)
+- 🧭 **[opsh](https://github.com/fireflylabss/opsh)** `CLI` — Small local-first shell in Rust (archived)
 
 </details>
 
