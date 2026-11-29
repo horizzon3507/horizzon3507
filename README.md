@@ -40,7 +40,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 ### Dev & Agent Workflow
 
-- <img src="https://raw.githubusercontent.com/horizzon3507/scaffold/main/assets/logo.svg" width="18" align="middle" alt="scaffold"> **[scaffold](https://github.com/horizzon3507/scaffold)** — Spin up new projects from opinionated presets, zero-dep Rust CLI
+- <img src="https://raw.githubusercontent.com/horizzon3507/scaffold/main/assets/logo.svg" width="18" align="middle" alt="scaffold"> **[scaffold](https://github.com/horizzon3507/scaffold)** `CLI` — Spin up new projects from opinionated presets, zero-dep Rust CLI
 - 🩺 **[gitpulse](https://github.com/horizzon3507/gitpulse)** — Pulse-check every local repo: dirty trees, unpushed commits, stale branches, missing remotes
 - 🔗 **[skillsync](https://github.com/horizzon3507/skillsync)** — One skill store, symlinked into every agent harness
 - 🪄 **[SkillsByHory](https://github.com/horizzon3507/SkillsByHory)** — Agent skills by Hory: atomic commits, stacked PRs, scoped issues, versioning
