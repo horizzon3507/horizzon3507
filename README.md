@@ -50,7 +50,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 ### Linux / System Utilities
 
-- 🧹 **[tend](https://github.com/horizzon3507/tend)** — Tends your machine: scans dead weight, cleans safely, backs up dotfiles
+- 🧹 **[tend](https://github.com/horizzon3507/tend)** `CLI` — Tends your machine: scans dead weight, cleans safely, backs up dotfiles
 - 🎙️ **[stfu](https://github.com/horizzon3507/stfu)** — Kill switch for all microphones: Rust CLI for PipeWire/WirePlumber
 - 🔄 **[handoff](https://github.com/horizzon3507/handoff)** — Send files between devices over local Wi-Fi
 - 🚩 **[nationfetch](https://github.com/horizzon3507/nationfetch)** — neofetch-style country info in the terminal: flag art side-by-side with data, in Rust
