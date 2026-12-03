@@ -17,10 +17,10 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 ## Start Here
 
-- <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://ace.is-a.bot)** — all-in-one fluxer bot: moderation, info cards and per-server prefix
+- <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://github.com/horizzon3507/ace)** — all-in-one fluxer bot: moderation, info cards and per-server prefix
 - <img src="fluboard-favicon.svg" width="18" align="middle" alt="fluboard"> **[fluboard](https://fluboard.site)** — catalog of brazilian fluxer communities and bots
 - <img src="fluhook-logo.svg" width="18" align="middle" alt="fluhook"> **[fluhook](https://fluhook.hory.one)** — webhook builder for fluxer: compose, preview and send with native visuals
-- <img src="yuzuha-logo.svg" width="18" align="middle" alt="yuzuha"> **[yuzuha](https://yuzuha.js.org)** — typescript framework for fluxer bots with typed commands
+- <img src="yuzuha-logo.svg" width="18" align="middle" alt="yuzuha"> **[yuzuha](https://github.com/horizzon3507/yuzuha)** — typescript framework for fluxer bots with typed commands
 
 ## Current Projects
 
