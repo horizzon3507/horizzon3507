@@ -17,10 +17,10 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 
 ## Start Here
 
-- ✍️ **[abstract](https://github.com/fireflylabss/abstract)** — native Markdown notes editor built on Rust + GPUI
-- 🎵 **[stillmusic](https://github.com/horizzon3507/stillmusic)** — black-and-white MPV CLI music player
-- 🪄 **[skills](https://github.com/horizzon3507/skills)** — Agent skills by Hory: atomic commits, stacked PRs, scoped issues, versioning
-- <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://github.com/horizzon3507/ace)** — all-in-one Fluxer bot: moderation, info cards, per-server prefix
+- <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://github.com/horizzon3507/ace)** — all-in-one fluxer bot: moderation, info cards and per-server prefix
+- <img src="fluboard-favicon.svg" width="18" align="middle" alt="fluboard"> **[fluboard](https://fluboard.site)** — catalog of brazilian fluxer communities and bots
+- <img src="fluhook-logo.svg" width="18" align="middle" alt="fluhook"> **[fluhook](https://fluhook.hory.one)** — webhook builder for fluxer: compose, preview and send with native visuals
+- <img src="yuzuha-logo.svg" width="18" align="middle" alt="yuzuha"> **[yuzuha](https://github.com/horizzon3507/yuzuha)** — typescript framework for fluxer bots with typed commands
 
 ## Current Projects
 
@@ -29,7 +29,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)**. Tools that feel like
 - <img src="fluboard-favicon.svg" width="18" align="middle" alt="fluboard"> **[fluboard](https://fluboard.hory.one)** `Web` — Catalog of Brazilian Fluxer communities and bots
 - <img src="fluhook-logo.svg" width="18" align="middle" alt="fluhook"> **[fluhook](https://fluhook.hory.one)** `Web` — Webhook builder for Fluxer: compose, preview and send with Fluxer-native visuals
 - <img src="ace-emoji.png" width="18" align="middle" alt="ace"> **[ace](https://github.com/horizzon3507/ace)** `Bot` — all-in-one Fluxer bot: moderation, info cards, per-server prefix
-- 🍋 **[Yuzuha](https://github.com/horizzon3507/yuzuha)** `TS` — TypeScript framework for Fluxer bots with typed commands and optional scripts
+- <img src="yuzuha-logo.svg" width="18" align="middle" alt="yuzuha"> **[Yuzuha](https://github.com/horizzon3507/yuzuha)** `TS` — TypeScript framework for Fluxer bots with typed commands and optional scripts
 - 🧱 **[Flush](https://github.com/horizzon3507/Flush)** `Rust` — Rust framework for Fluxer bots: Gateway WS + REST + command router, parity with @fluxerjs/core
 
 ### Apps & Media
