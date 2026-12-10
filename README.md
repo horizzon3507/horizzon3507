@@ -118,3 +118,9 @@ Building around **[aspaslabs.com](https://aspaslabs.com)** — local-first tools
 | **[discord](https://discord.com/users/1011380383801155614)** | `horizzon3507` |
 
 <sub>teams: [the stupid team](https://thestupid.team) · [aspas labs](https://github.com/aspas-labs) · [firefly labs](https://github.com/fireflylabss) · [leafole labs](https://github.com/Leafole-Labs) · [aency](https://github.com/aencyorganization) · [basecase](https://github.com/Basecase-Labs) · [blink](https://github.com/BlinkOSTeam)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-footer.svg" />
+  <img alt="Horizzon profile footer status bar" src="assets/profile-footer.svg" width="100%" />
+</picture>
