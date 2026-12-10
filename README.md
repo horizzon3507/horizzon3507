@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero.svg" />
-  <img alt="Horizzon — quiet software profile hero" src="assets/profile-hero.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg" />
+  <img alt="Horizzon — quiet software profile hero" src="assets/profile-hero-light.svg" width="100%" />
 </picture>
 
 <p>
@@ -120,7 +120,7 @@ Building around **[aspaslabs.com](https://aspaslabs.com)** — local-first tools
 <sub>teams: [the stupid team](https://thestupid.team) · [aspas labs](https://github.com/aspas-labs) · [firefly labs](https://github.com/fireflylabss) · [leafole labs](https://github.com/Leafole-Labs) · [aency](https://github.com/aencyorganization) · [basecase](https://github.com/Basecase-Labs) · [blink](https://github.com/BlinkOSTeam)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-footer.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-footer.svg" />
-  <img alt="Horizzon profile footer status bar" src="assets/profile-footer.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-footer-light.svg" />
+  <img alt="Horizzon profile footer status bar" src="assets/profile-footer-light.svg" width="100%" />
 </picture>

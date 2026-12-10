@@ -3,12 +3,12 @@
   <desc id="desc">A minimal website-like profile header inspired by hory.one, adapting to GitHub light and dark themes.</desc>
   <style>
     :root {
-      --bg: #f7f7f1;
-      --fg: #242421;
-      --dim: #62625c;
-      --muted: #8a897f;
-      --accent: #877a67;
-      --border: rgba(36, 36, 33, .16);
+      --bg: #111210;
+      --fg: #e8e7df;
+      --dim: #a3a198;
+      --muted: #74736b;
+      --accent: #a29178;
+      --border: rgba(232, 231, 223, .16);
       --surface: rgba(36, 36, 33, .05);
     }
     @media (prefers-color-scheme: dark) {
@@ -53,8 +53,8 @@
       45% { opacity: 1; transform: scale(1); }
     }
     @keyframes rise {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
+      from { transform: translateY(8px); }
+      to { transform: translateY(0); }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
