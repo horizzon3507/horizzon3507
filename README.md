@@ -106,7 +106,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 ## Projects
 
 <details>
-<summary><strong>Apps &amp; media <a name="apps"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
+<summary id="apps"><strong>Apps &amp; media <code>4</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -118,7 +118,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Development &amp; agents <a name="dev"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>8</code></strong></summary>
+<summary id="dev"><strong>Development &amp; agents <code>8</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -134,7 +134,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Linux &amp; system tools <a name="linux"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
+<summary id="linux"><strong>Linux &amp; system tools <code>4</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -146,7 +146,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Unofficial AUR packages <a name="aur"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
+<summary id="aur"><strong>Unofficial AUR packages <code>3</code></strong></summary>
 
 | Package | Description |
 | :--- | :--- |
@@ -159,7 +159,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 ## Contributions & archive
 
 <details>
-<summary><strong>Contributions <a name="contributions"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
+<summary id="contributions"><strong>Contributions <code>3</code></strong></summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -170,7 +170,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Retired projects <a name="archive"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>2</code></strong></summary>
+<summary id="archive"><strong>Retired projects <code>2</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |

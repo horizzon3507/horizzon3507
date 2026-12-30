@@ -106,7 +106,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 ## Projetos
 
 <details>
-<summary><strong>Apps e mídia <a name="apps"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
+<summary id="apps"><strong>Apps e mídia <code>4</code></strong></summary>
 
 | Projeto | Descrição |
 | :--- | :--- |
@@ -118,7 +118,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </details>
 
 <details>
-<summary><strong>Desenvolvimento e agentes <a name="dev"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>8</code></strong></summary>
+<summary id="dev"><strong>Desenvolvimento e agentes <code>8</code></strong></summary>
 
 | Projeto | Descrição |
 | :--- | :--- |
@@ -134,7 +134,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </details>
 
 <details>
-<summary><strong>Linux e utilitários <a name="linux"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
+<summary id="linux"><strong>Linux e utilitários <code>4</code></strong></summary>
 
 | Projeto | Descrição |
 | :--- | :--- |
@@ -146,7 +146,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </details>
 
 <details>
-<summary><strong>Pacotes não oficiais no AUR <a name="aur"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
+<summary id="aur"><strong>Pacotes não oficiais no AUR <code>3</code></strong></summary>
 
 | Pacote | Descrição |
 | :--- | :--- |
@@ -159,7 +159,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 ## Contribuições e arquivo
 
 <details>
-<summary><strong>Contribuições <a name="contributions"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
+<summary id="contributions"><strong>Contribuições <code>3</code></strong></summary>
 
 | Projeto | Contribuição |
 | :--- | :--- |
@@ -170,7 +170,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </details>
 
 <details>
-<summary><strong>Projetos descontinuados <a name="archive"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>2</code></strong></summary>
+<summary id="archive"><strong>Projetos descontinuados <code>2</code></strong></summary>
 
 | Projeto | Descrição |
 | :--- | :--- |
