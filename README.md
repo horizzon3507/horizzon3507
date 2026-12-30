@@ -19,10 +19,11 @@
 I build tools for my daily workflow and work on projects at **[Aspas&nbsp;Labs](https://aspaslabs.com)**.<br>
 I like old desktop UIs, liminal spaces and too many terminal tabs.
 
-<a href="https://hory.one"><img src="https://img.shields.io/badge/hory.one-c6420a?style=flat-square" alt="hory.one" height="24"></a>
+<a href="https://hory.one"><img src="assets/hory.svg" alt="hory.one"></a>
 <a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
 <a href="https://www.tiktok.com/@horyhours"><img src="assets/tiktok.svg" alt="TikTok"></a>
-<a href="https://discord.com/users/1011380383801155614"><img src="https://img.shields.io/badge/Discord-272323?style=flat-square&amp;logo=discord&amp;logoColor=ff743c" height="24" alt="Discord"></a>
+<a href="https://fluxer.com/users/1473035660161241245"><img src="assets/fluxer.svg" alt="Fluxer"></a>
+<a href="https://discord.com/users/1011380383801155614"><img src="https://img.shields.io/badge/Discord-272323?style=flat-square&amp;logo=discord&amp;logoColor=ff743c" width="84" height="24" alt="Discord"></a>
 
 </div>
 
@@ -33,9 +34,9 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
       <strong>Languages</strong><br>
       <img src="https://img.shields.io/badge/Rust-272323?style=flat-square&amp;logo=rust&amp;logoColor=ff743c" alt="Rust">
       <img src="https://img.shields.io/badge/C%2B%2B-272323?style=flat-square&amp;logo=cplusplus&amp;logoColor=ff743c" alt="C++">
-      <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-272323?style=flat-square" alt="Blood"></a>
       <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
       <img src="https://img.shields.io/badge/JavaScript-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c" alt="JavaScript">
+      <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-272323?style=flat-square" alt="Blood"></a>
     </td>
   </tr>
   <tr>
@@ -52,17 +53,17 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
       <img src="https://img.shields.io/badge/Linux-272323?style=flat-square&amp;logo=linux&amp;logoColor=ff743c" alt="Linux">
       <img src="https://img.shields.io/badge/Tauri-272323?style=flat-square&amp;logo=tauri&amp;logoColor=ff743c" alt="Tauri">
       <img src="https://img.shields.io/badge/Electron-272323?style=flat-square&amp;logo=electron&amp;logoColor=ff743c" alt="Electron">
-      <a href="https://github.com/anomalyco/rune"><img src="https://img.shields.io/badge/Rune-272323?style=flat-square" alt="Rune"></a>
       <a href="https://www.gpui.rs/"><img src="https://img.shields.io/badge/GPUI-272323?style=flat-square&amp;logo=zedindustries&amp;logoColor=ff743c" alt="GPUI"></a>
+      <a href="https://github.com/anomalyco/rune"><img src="https://img.shields.io/badge/Rune-272323?style=flat-square" alt="Rune"></a>
     </td>
   </tr>
   <tr>
     <td height="66">
       <strong>Agents</strong><br>
-      <img src="https://img.shields.io/badge/Codex-272323?style=flat-square" alt="Codex">
+      <img src="assets/codex.svg" alt="Codex">
       <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OpenCode-272323?style=flat-square&amp;logo=opencode&amp;logoColor=ff743c" alt="OpenCode"></a>
+      <img src="assets/devin.svg" alt="Devin">
       <a href="https://omp.sh"><img src="https://img.shields.io/badge/omp-272323?style=flat-square" alt="omp"></a>
-      <img src="https://img.shields.io/badge/Devin-272323?style=flat-square" alt="Devin">
     </td>
   </tr>
 </table>
@@ -102,6 +103,8 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </table>
 
 <br clear="both">
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Projects
 
@@ -156,6 +159,8 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 </details>
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Contributions & archive
 
 <details>
@@ -163,9 +168,9 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 | Project | Contribution |
 | :--- | :--- |
-| **[synara](https://github.com/Emanuele-web04/synara)** | Web and Linux fixes |
-| **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim)** | JSONC configuration and a native Antigravity provider |
-| **[global](https://github.com/globaloficial/global)** | Licensing cleanup with PolyForm Noncommercial |
+| <a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" align="middle" alt=""> <strong>synara</strong></a> | Web and Linux fixes |
+| <a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a> | JSONC configuration and a native Antigravity provider |
+| <a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" align="middle" alt=""> <strong>global</strong></a> | Licensing cleanup with PolyForm Noncommercial |
 
 </details>
 
