@@ -1,12 +1,10 @@
 <table>
   <tr>
-    <td colspan="2" align="right">
-      <div align="right"><a href="./README.md" title="English"><img src="assets/lang/en-active.svg" alt="EN" align="middle"></a><a href="./README.pt-BR.md" title="Português"><img src="assets/lang/pt.svg" alt="PT" align="middle"></a></div>
+    <td width="70%">
+      <a href="https://github.com/horizzon3507" title="Follow @horizzon3507 on GitHub"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" align="middle" alt="@horizzon3507"></a> <a href="https://ko-fi.com/Y2F22A3045"><img src="https://ko-fi.com/img/githubbutton_sm.svg" width="86" align="middle" alt="Ko-fi"></a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <a href="https://github.com/horizzon3507" title="Follow @horizzon3507 on GitHub"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" alt="@horizzon3507"></a>&nbsp;<a href="https://ko-fi.com/Y2F22A3045"><picture><source media="(max-width: 429px)" srcset="https://ko-fi.com/img/githubbutton_sm.svg" width="112" height="15"><img src="https://ko-fi.com/img/githubbutton_sm.svg" width="223" height="30" align="middle" alt="Ko-fi"></picture></a>
+    <td width="30%" align="right">
+      <div align="right"><a href="./README.md" title="English"><img src="assets/lang/en-active.svg" width="36" height="24" alt="EN" align="middle"></a><a href="./README.pt-BR.md" title="Português"><img src="assets/lang/pt.svg" width="36" height="24" alt="PT" align="middle"></a></div>
     </td>
   </tr>
   <tr>
@@ -169,17 +167,17 @@ I build modern solutions to everyday problems and love the command line.
 ## Contributions
 
 <table align="left">
-  <tr><th width="360" align="left">Unofficial AUR packages</th></tr>
-  <tr><td><a href="https://aur.archlinux.org/packages/synara"><strong>synara-aur</strong></a><br><a href="https://trysynara.com">Synara</a> AppImage</td></tr>
-  <tr><td><a href="https://aur.archlinux.org/packages/fluxter"><strong>fluxter-aur</strong></a><br><a href="https://github.com/AIVirtuoso/fluxter">Fluxter</a>, a terminal client for Fluxer</td></tr>
-  <tr><td><a href="https://aur.archlinux.org/packages/tardigrade"><strong>tardigrade-aur</strong></a><br><a href="https://github.com/smoothyy3/tardigrade">Tardigrade</a>, a self-healing terminal creature</td></tr>
+  <tr><th width="360" align="left">Contributions</th></tr>
+  <tr><td height="66"><a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" height="18" align="middle" alt=""> <strong>synara</strong></a><br>Web and Linux fixes</td></tr>
+  <tr><td height="88"><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" height="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a><br>JSONC configuration and a native Antigravity provider</td></tr>
+  <tr><td height="66"><a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" height="18" align="middle" alt=""> <strong>global</strong></a><br>Licensing cleanup with PolyForm Noncommercial</td></tr>
 </table>
 
 <table align="left">
-  <tr><th width="360" align="left">Contributions</th></tr>
-  <tr><td><a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" align="middle" alt=""> <strong>synara</strong></a><br>Web and Linux fixes</td></tr>
-  <tr><td><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a><br>JSONC configuration and a native Antigravity provider</td></tr>
-  <tr><td><a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" align="middle" alt=""> <strong>global</strong></a><br>Licensing cleanup with PolyForm Noncommercial</td></tr>
+  <tr><th width="360" align="left">Unofficial AUR packages</th></tr>
+  <tr><td height="66"><a href="https://aur.archlinux.org/packages/synara"><img src="assets/contributions/synara.png" width="18" height="18" align="middle" alt=""> <strong>synara-aur</strong></a><br><a href="https://trysynara.com">Synara</a> AppImage</td></tr>
+  <tr><td height="88"><a href="https://aur.archlinux.org/packages/fluxter"><img src="assets/fluxer.svg" width="18" height="18" align="middle" alt=""> <strong>fluxter-aur</strong></a><br><a href="https://github.com/AIVirtuoso/fluxter">Fluxter</a>, a terminal client for Fluxer</td></tr>
+  <tr><td height="66"><a href="https://aur.archlinux.org/packages/tardigrade"><img src="assets/aur/tardigrade.png" width="18" height="18" align="middle" alt=""> <strong>tardigrade-aur</strong></a><br><a href="https://github.com/smoothyy3/tardigrade">Tardigrade</a>, a self-healing terminal creature</td></tr>
 </table>
 
 <br clear="both">
