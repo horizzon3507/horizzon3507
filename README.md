@@ -2,7 +2,7 @@
   <tr>
     <td><a href="https://github.com/horizzon3507"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" alt="@horizzon3507"></a></td>
     <td align="right">
-      <div align="right"><strong>EN</strong> &nbsp;·&nbsp; <a href="./README.pt-BR.md" title="Português (BR)">PT-BR</a></div>
+      <div align="right"><a href="./README.md" title="English"><img src="assets/lang/en-active.svg" alt="EN" align="middle"></a><a href="./README.pt-BR.md" title="Português"><img src="assets/lang/pt.svg" alt="PT" align="middle"></a></div>
     </td>
   </tr>
   <tr>
@@ -19,79 +19,94 @@
 I build tools for my daily workflow and work on projects at **[Aspas&nbsp;Labs](https://aspaslabs.com)**.<br>
 I like old desktop UIs, liminal spaces and too many terminal tabs.
 
-**[hory.one](https://hory.one)** &nbsp;·&nbsp; [X](https://x.com/horizzon3507) &nbsp;·&nbsp; [Discord](https://discord.com/users/1011380383801155614)
+<a href="https://hory.one"><img src="https://img.shields.io/badge/hory.one-c6420a?style=flat-square" alt="hory.one" height="24"></a>
+<a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
+<a href="https://www.tiktok.com/@horyhours"><img src="assets/tiktok.svg" alt="TikTok"></a>
+<a href="https://discord.com/users/1011380383801155614"><img src="https://img.shields.io/badge/Discord-272323?style=flat-square&amp;logo=discord&amp;logoColor=ff743c" height="24" alt="Discord"></a>
 
 </div>
 
-## Toolkit
-
-<table>
+<table align="left">
+  <tr><th width="352" align="left">Toolkit</th></tr>
   <tr>
-    <th align="left" width="180">Languages</th>
-    <td width="720">
+    <td height="66">
+      <strong>Languages</strong><br>
       <img src="https://img.shields.io/badge/Rust-272323?style=flat-square&amp;logo=rust&amp;logoColor=ff743c" alt="Rust">
+      <img src="https://img.shields.io/badge/C%2B%2B-272323?style=flat-square&amp;logo=cplusplus&amp;logoColor=ff743c" alt="C++">
+      <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-272323?style=flat-square" alt="Blood"></a>
       <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
       <img src="https://img.shields.io/badge/JavaScript-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c" alt="JavaScript">
     </td>
   </tr>
   <tr>
-    <th align="left" width="180">Web &amp; server</th>
-    <td width="720">
+    <td height="66">
+      <strong>Web &amp; server</strong><br>
       <img src="https://img.shields.io/badge/Web-272323?style=flat-square&amp;logo=googlechrome&amp;logoColor=ff743c" alt="Web">
       <img src="https://img.shields.io/badge/Node.js-272323?style=flat-square&amp;logo=nodedotjs&amp;logoColor=ff743c" alt="Node.js">
       <img src="https://img.shields.io/badge/Bun-272323?style=flat-square&amp;logo=bun&amp;logoColor=ff743c" alt="Bun">
     </td>
   </tr>
   <tr>
-    <th align="left" width="180">Desktop</th>
-    <td width="720">
+    <td height="66">
+      <strong>Desktop</strong><br>
       <img src="https://img.shields.io/badge/Linux-272323?style=flat-square&amp;logo=linux&amp;logoColor=ff743c" alt="Linux">
       <img src="https://img.shields.io/badge/Tauri-272323?style=flat-square&amp;logo=tauri&amp;logoColor=ff743c" alt="Tauri">
       <img src="https://img.shields.io/badge/Electron-272323?style=flat-square&amp;logo=electron&amp;logoColor=ff743c" alt="Electron">
+      <a href="https://github.com/anomalyco/rune"><img src="https://img.shields.io/badge/Rune-272323?style=flat-square" alt="Rune"></a>
+      <a href="https://www.gpui.rs/"><img src="https://img.shields.io/badge/GPUI-272323?style=flat-square&amp;logo=zedindustries&amp;logoColor=ff743c" alt="GPUI"></a>
     </td>
   </tr>
   <tr>
-    <th align="left" width="180">Agents</th>
-    <td width="720">
+    <td height="66">
+      <strong>Agents</strong><br>
       <img src="https://img.shields.io/badge/Codex-272323?style=flat-square" alt="Codex">
-      <img src="https://img.shields.io/badge/Cursor-272323?style=flat-square" alt="Cursor">
+      <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OpenCode-272323?style=flat-square&amp;logo=opencode&amp;logoColor=ff743c" alt="OpenCode"></a>
+      <a href="https://omp.sh"><img src="https://img.shields.io/badge/omp-272323?style=flat-square" alt="omp"></a>
       <img src="https://img.shields.io/badge/Devin-272323?style=flat-square" alt="Devin">
     </td>
   </tr>
 </table>
 
-## Projects
-
-<details open>
-<summary><strong>Featured on Fluxer &nbsp;<code>4</code></strong></summary>
-
-<table>
+<table align="right">
+  <tr><th width="368" align="left">Featured on Fluxer</th></tr>
   <tr>
-    <th align="left" width="220">Project</th>
-    <th align="left" width="720">Description</th>
+    <td>
+      <a href="https://github.com/horizzon3507/ace"><img src="ace-emoji.png" width="18" align="middle" alt=""> <strong>ace</strong></a><br>
+      AI and moderation bot built with Yuzuha
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/horizzon3507/ace"><img src="ace-emoji.png" width="18" align="middle" alt="">&nbsp;<strong>ace</strong></a></td>
-    <td>Moderate servers and look up member profiles</td>
+    <td>
+      <a href="https://fluboard.site"><img src="fluboard-favicon.svg" width="18" align="middle" alt=""> <strong>fluboard</strong></a><br>
+      List and vote for Brazilian servers and bots
+    </td>
   </tr>
   <tr>
-    <td><a href="https://fluboard.site"><img src="fluboard-favicon.svg" width="18" align="middle" alt="">&nbsp;<strong>fluboard</strong></a></td>
-    <td>Find Brazilian communities and bots</td>
+    <td>
+      <a href="https://fluhook.hory.one"><img src="fluhook-logo.svg" width="18" align="middle" alt=""> <strong>fluhook</strong></a><br>
+      Visual webhook editor with code export
+    </td>
   </tr>
   <tr>
-    <td><a href="https://fluhook.hory.one"><img src="fluhook-logo.svg" width="18" align="middle" alt="">&nbsp;<strong>fluhook</strong></a></td>
-    <td>Compose, preview and send webhooks</td>
+    <td>
+      <a href="https://github.com/horizzon3507/fluxer-red"><img src="assets/fluxer-red.svg" width="18" align="middle" alt=""> <strong>fluxer-red</strong></a><br>
+      Unofficial cross-platform client built with Rune
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/horizzon3507/yuzuha"><img src="yuzuha-logo.svg" width="18" align="middle" alt="">&nbsp;<strong>yuzuha</strong></a></td>
-    <td>Build bots with typed commands in TypeScript</td>
+    <td>
+      <a href="https://github.com/horizzon3507/yuzuha"><img src="yuzuha-logo.svg" width="18" align="middle" alt=""> <strong>yuzuha</strong></a><br>
+      Typed commands for bots in TypeScript
+    </td>
   </tr>
 </table>
 
-</details>
+<br clear="both">
+
+## Projects
 
 <details>
-<summary><strong>Apps &amp; media &nbsp;<code>4</code></strong></summary>
+<summary><strong>Apps &amp; media <a name="apps"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -103,7 +118,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Development &amp; agents &nbsp;<code>8</code></strong></summary>
+<summary><strong>Development &amp; agents <a name="dev"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>8</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -119,7 +134,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Linux &amp; system tools &nbsp;<code>5</code></strong></summary>
+<summary><strong>Linux &amp; system tools <a name="linux"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>4</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -127,12 +142,11 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 | **[stfu](https://github.com/horizzon3507/stfu)** | Mute every PipeWire microphone with one command |
 | **[handoff](https://github.com/horizzon3507/handoff)** | Send files between devices over local Wi-Fi |
 | **[nationfetch](https://github.com/horizzon3507/nationfetch)** | Show a country’s flag and statistics in the terminal |
-| **[agk-reborn](https://github.com/horizzon3507/agk-reborn)** | Switch accounts in the Antigravity CLI |
 
 </details>
 
 <details>
-<summary><strong>Unofficial AUR packages &nbsp;<code>3</code></strong></summary>
+<summary><strong>Unofficial AUR packages <a name="aur"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
 
 | Package | Description |
 | :--- | :--- |
@@ -142,21 +156,10 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 </details>
 
-<details>
-<summary><strong>Experiments &nbsp;<code>3</code></strong></summary>
-
-| Project | Description |
-| :--- | :--- |
-| **[HoryNotes](https://github.com/horizzon3507/HoryNotes)** | A floating bubble for quick notes on Linux |
-| **[dominômetro](https://dominios.hory.one)** | Compare domain prices in Brazil with exchange rates and IOF included |
-| **[exitq](https://github.com/horizzon3507/exitq)** | Extract CopyQ backups into ordered files |
-
-</details>
-
 ## Contributions & archive
 
 <details>
-<summary><strong>Contributions &nbsp;<code>3</code></strong></summary>
+<summary><strong>Contributions <a name="contributions"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>3</code></strong></summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -167,7 +170,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 </details>
 
 <details>
-<summary><strong>Retired projects &nbsp;<code>2</code></strong></summary>
+<summary><strong>Retired projects <a name="archive"><img src="assets/arrow.svg" width="18" align="middle" alt=""></a> <code>2</code></strong></summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -180,6 +183,12 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 <div align="center">
 
-[The&nbsp;Stupid&nbsp;Team](https://thestupid.team) · [Aspas&nbsp;Labs](https://github.com/aspas-labs) · [Firefly&nbsp;Labs](https://github.com/fireflylabss) · [Leafole&nbsp;Labs](https://github.com/Leafole-Labs) · [Aency](https://github.com/aencyorganization) · [Basecase&nbsp;Labs](https://github.com/Basecase-Labs) · [Blink&nbsp;Team](https://github.com/BlinkOSTeam)
+<a href="https://thestupid.team"><img src="assets/teams/tst.png" height="24" alt="The Stupid Team"></a>
+<a href="https://github.com/aspas-labs"><img src="assets/teams/aspas.png" height="24" alt="Aspas Labs"></a>
+<a href="https://github.com/fireflylabss"><img src="assets/teams/firefly.png" height="24" alt="Firefly Labs"></a>
+<a href="https://github.com/Leafole-Labs"><img src="assets/teams/leafole.png" height="24" alt="Leafole Labs"></a>
+<a href="https://github.com/aencyorganization"><img src="assets/teams/aency.png" height="24" alt="Aency"></a>
+<a href="https://github.com/Basecase-Labs"><img src="assets/teams/basecase.png" height="24" alt="Basecase Labs"></a>
+<a href="https://github.com/BlinkOSTeam"><img src="assets/teams/blink.png" height="24" alt="Blink Team"></a>
 
 </div>
