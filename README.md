@@ -1,20 +1,64 @@
-<img src="assets/horizzon.jpg" width="100%" alt="Horizzon">
+<table>
+  <tr>
+    <td><a href="https://github.com/horizzon3507"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" alt="@horizzon3507"></a></td>
+    <td align="right">
+      <div align="right"><strong>EN</strong> &nbsp;·&nbsp; <a href="./README.pt-BR.md" title="Português (BR)">PT-BR</a></div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <div align="center">
+        <img src="assets/horizzon.jpg" width="100%" alt="Horizzon">
+      </div>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-<strong>English</strong> &nbsp;·&nbsp; <a href="./README.pt-BR.md">Português (BR)</a>
 
 I build tools for my daily workflow and work on projects at **[Aspas&nbsp;Labs](https://aspaslabs.com)**.<br>
 I like old desktop UIs, liminal spaces and too many terminal tabs.
 
-**[hory.one](https://hory.one)** &nbsp;·&nbsp; [GitHub](https://github.com/horizzon3507) &nbsp;·&nbsp; [X](https://x.com/horizzon3507) &nbsp;·&nbsp; [Discord](https://discord.com/users/1011380383801155614)
-
-`Web`&nbsp;`JavaScript`&nbsp;`TypeScript` `Rust`&nbsp;`Node.js`&nbsp;`Bun`<br>
-`Linux`&nbsp;`Tauri`&nbsp;`Electron` `Codex`&nbsp;`Cursor`&nbsp;`Devin`
+**[hory.one](https://hory.one)** &nbsp;·&nbsp; [X](https://x.com/horizzon3507) &nbsp;·&nbsp; [Discord](https://discord.com/users/1011380383801155614)
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+## Toolkit
+
+<table>
+  <tr>
+    <th align="left">Languages</th>
+    <td width="100%">
+      <img src="https://img.shields.io/badge/Rust-272323?style=flat-square&amp;logo=rust&amp;logoColor=ff743c" alt="Rust">
+      <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c" alt="JavaScript">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Web &amp; server</th>
+    <td width="100%">
+      <img src="https://img.shields.io/badge/Web-272323?style=flat-square&amp;logo=googlechrome&amp;logoColor=ff743c" alt="Web">
+      <img src="https://img.shields.io/badge/Node.js-272323?style=flat-square&amp;logo=nodedotjs&amp;logoColor=ff743c" alt="Node.js">
+      <img src="https://img.shields.io/badge/Bun-272323?style=flat-square&amp;logo=bun&amp;logoColor=ff743c" alt="Bun">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Desktop</th>
+    <td width="100%">
+      <img src="https://img.shields.io/badge/Linux-272323?style=flat-square&amp;logo=linux&amp;logoColor=ff743c" alt="Linux">
+      <img src="https://img.shields.io/badge/Tauri-272323?style=flat-square&amp;logo=tauri&amp;logoColor=ff743c" alt="Tauri">
+      <img src="https://img.shields.io/badge/Electron-272323?style=flat-square&amp;logo=electron&amp;logoColor=ff743c" alt="Electron">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Agents</th>
+    <td width="100%">
+      <img src="https://img.shields.io/badge/Codex-272323?style=flat-square" alt="Codex">
+      <img src="https://img.shields.io/badge/Cursor-272323?style=flat-square" alt="Cursor">
+      <img src="https://img.shields.io/badge/Devin-272323?style=flat-square" alt="Devin">
+    </td>
+  </tr>
+</table>
 
 <details open>
 <summary><strong>Featured on Fluxer</strong></summary>
