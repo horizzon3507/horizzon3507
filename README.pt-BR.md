@@ -16,8 +16,8 @@
 
 <div align="center">
 
-Crio ferramentas pro meu dia a dia e projetos na **[Aspas&nbsp;Labs](https://aspaslabs.com)**.<br>
-Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
+Sou um pesquisador na [Aspas Labs](https://aspaslabs.com) e Embaixador da [Cognition](https://cognition.ai).<br>
+Faço soluções modernas para problemas do cotidiano e sou um entusiasta da linha de comando.
 
 <a href="https://hory.one"><img src="assets/hory.svg" alt="hory.one"></a>
 <a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
@@ -28,15 +28,7 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </div>
 
 <table align="left">
-  <tr>
-    <th align="left">
-      Ferramentas<br>
-      <picture>
-        <source media="(max-width: 899px)" srcset="assets/divider.svg" width="840">
-        <img src="assets/divider.svg" width="378" height="5" align="middle" alt="">
-      </picture>
-    </th>
-  </tr>
+  <tr><th width="333" align="left">Ferramentas</th></tr>
   <tr>
     <td height="66">
       <strong>Linguagens</strong><br>
@@ -82,16 +74,14 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
   </tr>
 </table>
 
-<table align="right">
-  <tr>
-    <th align="left">
-      Destaques no Fluxer<br>
-      <picture>
-        <source media="(max-width: 899px)" srcset="assets/divider.svg" width="840">
-        <img src="assets/divider.svg" width="378" height="5" align="middle" alt="">
-      </picture>
-    </th>
-  </tr>
+<picture>
+  <source media="(max-width: 799px)" srcset="assets/transparent.svg" width="1" height="1">
+  <source media="(max-width: 929px)" srcset="assets/transparent.svg" width="40" height="390">
+  <img src="assets/divider-vertical.svg" width="100" height="390" align="left" alt="">
+</picture>
+
+<table align="left">
+  <tr><th width="333" align="left">Destaques no Fluxer</th></tr>
   <tr>
     <td>
       <a href="https://github.com/horizzon3507/ace"><img src="ace-emoji.png" width="18" align="middle" alt=""> <strong>ace</strong></a><br>
@@ -204,8 +194,4 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 <a href="https://github.com/aspas-labs"><img src="assets/teams/aspas.png" height="24" alt="Aspas Labs"></a>
 <a href="https://github.com/fireflylabss"><img src="assets/teams/firefly.png" height="24" alt="Firefly Labs"></a>
 <a href="https://github.com/Leafole-Labs"><img src="assets/teams/leafole.png" height="24" alt="Leafole Labs"></a>
-<a href="https://github.com/aencyorganization"><img src="assets/teams/aency.png" height="24" alt="Aency"></a>
-<a href="https://github.com/Basecase-Labs"><img src="assets/teams/basecase.png" height="24" alt="Basecase Labs"></a>
-<a href="https://github.com/BlinkOSTeam"><img src="assets/teams/blink.png" height="24" alt="Blink Team"></a>
-
 </div>
