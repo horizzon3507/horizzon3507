@@ -1,8 +1,12 @@
 <table>
   <tr>
-    <td><a href="https://github.com/horizzon3507"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" alt="@horizzon3507"></a></td>
-    <td align="right">
+    <td colspan="2" align="right">
       <div align="right"><a href="./README.md" title="English"><img src="assets/lang/en.svg" alt="EN" align="middle"></a><a href="./README.pt-BR.md" title="Português"><img src="assets/lang/pt-active.svg" alt="PT" align="middle"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/horizzon3507" title="Seguir @horizzon3507 no GitHub"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" alt="@horizzon3507"></a>&nbsp;<a href="https://ko-fi.com/Y2F22A3045"><picture><source media="(max-width: 429px)" srcset="https://ko-fi.com/img/githubbutton_sm.svg" width="112" height="15"><img src="https://ko-fi.com/img/githubbutton_sm.svg" width="223" height="30" align="middle" alt="Ko-fi"></picture></a>
     </td>
   </tr>
   <tr>
@@ -19,10 +23,10 @@
 Sou um pesquisador na [Aspas Labs](https://aspaslabs.com) e Embaixador da [Cognition](https://cognition.ai).<br>
 Faço soluções modernas para problemas do cotidiano e sou um entusiasta da linha de comando.
 
-<a href="https://hory.one"><img src="assets/hory.svg" alt="hory.one"></a>
-<a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
-<a href="https://www.tiktok.com/@horyhours"><img src="assets/tiktok.svg" alt="TikTok"></a>
 <a href="https://fluxer.com/users/1473035660161241245"><img src="assets/fluxer.svg" alt="Fluxer"></a>
+<a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
+<a href="https://hory.one" title="Website"><img src="assets/hory.svg" alt="Website"></a>
+<a href="https://www.tiktok.com/@horyhours"><img src="assets/tiktok.svg" alt="TikTok"></a>
 <a href="https://discord.com/users/1011380383801155614"><img src="https://img.shields.io/badge/Discord-272323?style=flat-square&amp;logo=discord&amp;logoColor=ff743c" width="84" height="24" alt="Discord"></a>
 
 </div>
@@ -33,7 +37,6 @@ Faço soluções modernas para problemas do cotidiano e sou um entusiasta da lin
     <td height="66">
       <strong>Linguagens</strong><br>
       <img src="https://img.shields.io/badge/Rust-272323?style=flat-square&amp;logo=rust&amp;logoColor=ff743c" alt="Rust">
-      <img src="https://img.shields.io/badge/C%2B%2B-272323?style=flat-square&amp;logo=cplusplus&amp;logoColor=ff743c" alt="C++">
       <picture>
         <source media="(max-width: 429px)" srcset="https://img.shields.io/badge/TS-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c">
         <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
@@ -161,31 +164,25 @@ Faço soluções modernas para problemas do cotidiano e sou um entusiasta da lin
 
 </details>
 
-<details>
-<summary id="aur"><strong>Pacotes não oficiais no AUR <code>3</code></strong></summary>
-
-| Pacote | Descrição |
-| :--- | :--- |
-| **[synara-aur](https://aur.archlinux.org/packages/synara)** | AppImage do [Synara](https://trysynara.com) |
-| **[fluxter-aur](https://aur.archlinux.org/packages/fluxter)** | [Fluxter](https://github.com/AIVirtuoso/fluxter), cliente do Fluxer para o terminal |
-| **[tardigrade-aur](https://aur.archlinux.org/packages/tardigrade)** | [Tardigrade](https://github.com/smoothyy3/tardigrade), uma criatura de terminal que se regenera |
-
-</details>
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Contribuições
 
-<details>
-<summary id="community"><strong>Projetos da comunidade <code>3</code></strong></summary>
+<table align="left">
+  <tr><th width="360" align="left">Pacotes não oficiais no AUR</th></tr>
+  <tr><td><a href="https://aur.archlinux.org/packages/synara"><strong>synara-aur</strong></a><br>AppImage do <a href="https://trysynara.com">Synara</a></td></tr>
+  <tr><td><a href="https://aur.archlinux.org/packages/fluxter"><strong>fluxter-aur</strong></a><br><a href="https://github.com/AIVirtuoso/fluxter">Fluxter</a>, cliente do Fluxer para o terminal</td></tr>
+  <tr><td><a href="https://aur.archlinux.org/packages/tardigrade"><strong>tardigrade-aur</strong></a><br><a href="https://github.com/smoothyy3/tardigrade">Tardigrade</a>, uma criatura de terminal que se regenera</td></tr>
+</table>
 
-| Projeto | Contribuição |
-| :--- | :--- |
-| <a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" align="middle" alt=""> <strong>synara</strong></a> | Correções para web e Linux |
-| <a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a> | Configuração em JSONC e integração nativa com o Antigravity |
-| <a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" align="middle" alt=""> <strong>global</strong></a> | Revisão do licenciamento com a PolyForm Noncommercial |
+<table align="left">
+  <tr><th width="360" align="left">Contribuições</th></tr>
+  <tr><td><a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" align="middle" alt=""> <strong>synara</strong></a><br>Correções para web e Linux</td></tr>
+  <tr><td><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a><br>Configuração em JSONC e integração nativa com o Antigravity</td></tr>
+  <tr><td><a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" align="middle" alt=""> <strong>global</strong></a><br>Revisão do licenciamento com a PolyForm Noncommercial</td></tr>
+</table>
 
-</details>
+<br clear="both">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
