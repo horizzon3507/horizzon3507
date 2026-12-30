@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Horizzon" src="assets/banner-dark.svg" width="840">
-</picture>
+<img src="assets/horizzon.jpg" width="100%" alt="Horizzon">
 
 Building around **[aspaslabs.com](https://aspaslabs.com)** — powered by Linux (CachyOS), Rust, and too many terminal tabs.<br>
 Soft spot for liminal aesthetics and old desktop UIs. Builds things for himself first, then shares them.
