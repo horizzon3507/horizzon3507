@@ -28,14 +28,28 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </div>
 
 <table align="left">
-  <tr><th width="352" align="left">Ferramentas</th></tr>
+  <tr>
+    <th align="left">
+      Ferramentas<br>
+      <picture>
+        <source media="(max-width: 899px)" srcset="assets/divider.svg" width="840">
+        <img src="assets/divider.svg" width="378" height="5" align="middle" alt="">
+      </picture>
+    </th>
+  </tr>
   <tr>
     <td height="66">
       <strong>Linguagens</strong><br>
       <img src="https://img.shields.io/badge/Rust-272323?style=flat-square&amp;logo=rust&amp;logoColor=ff743c" alt="Rust">
       <img src="https://img.shields.io/badge/C%2B%2B-272323?style=flat-square&amp;logo=cplusplus&amp;logoColor=ff743c" alt="C++">
-      <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
-      <img src="https://img.shields.io/badge/JavaScript-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c" alt="JavaScript">
+      <picture>
+        <source media="(max-width: 429px)" srcset="https://img.shields.io/badge/TS-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c">
+        <img src="https://img.shields.io/badge/TypeScript-272323?style=flat-square&amp;logo=typescript&amp;logoColor=ff743c" alt="TypeScript">
+      </picture>
+      <picture>
+        <source media="(max-width: 429px)" srcset="https://img.shields.io/badge/JS-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c">
+        <img src="https://img.shields.io/badge/JavaScript-272323?style=flat-square&amp;logo=javascript&amp;logoColor=ff743c" alt="JavaScript">
+      </picture>
       <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-272323?style=flat-square" alt="Blood"></a>
     </td>
   </tr>
@@ -69,7 +83,15 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 </table>
 
 <table align="right">
-  <tr><th width="368" align="left">Destaques no Fluxer</th></tr>
+  <tr>
+    <th align="left">
+      Destaques no Fluxer<br>
+      <picture>
+        <source media="(max-width: 899px)" srcset="assets/divider.svg" width="840">
+        <img src="assets/divider.svg" width="378" height="5" align="middle" alt="">
+      </picture>
+    </th>
+  </tr>
   <tr>
     <td>
       <a href="https://github.com/horizzon3507/ace"><img src="ace-emoji.png" width="18" align="middle" alt=""> <strong>ace</strong></a><br>
@@ -161,26 +183,16 @@ Gosto de interfaces antigas, espaços liminares e abas demais no terminal.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## Contribuições e arquivo
+## Contribuições
 
 <details>
-<summary id="contributions"><strong>Contribuições <code>3</code></strong></summary>
+<summary id="community"><strong>Projetos da comunidade <code>3</code></strong></summary>
 
 | Projeto | Contribuição |
 | :--- | :--- |
 | <a href="https://github.com/Emanuele-web04/synara"><img src="assets/contributions/synara.png" width="18" align="middle" alt=""> <strong>synara</strong></a> | Correções para web e Linux |
 | <a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/contributions/oh-my-opencode-slim.png" width="18" align="middle" alt=""> <strong>oh-my-opencode-slim</strong></a> | Configuração em JSONC e integração nativa com o Antigravity |
 | <a href="https://github.com/globaloficial/global"><img src="assets/contributions/global.png" width="18" align="middle" alt=""> <strong>global</strong></a> | Revisão do licenciamento com a PolyForm Noncommercial |
-
-</details>
-
-<details>
-<summary id="archive"><strong>Projetos descontinuados <code>2</code></strong></summary>
-
-| Projeto | Descrição |
-| :--- | :--- |
-| **[aire](https://github.com/fireflylabss/aire)** | Um app de escrita sem distrações |
-| **[opsh](https://github.com/fireflylabss/opsh)** | Um shell leve em Rust com foco no uso local |
 
 </details>
 
