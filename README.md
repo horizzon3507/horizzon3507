@@ -2,13 +2,15 @@
 
 <div align="center">
 
-I build tools for myself and share the ones I use. I also work on projects at **[Aspas Labs](https://aspaslabs.com)**.<br>
+<strong>English</strong> &nbsp;·&nbsp; <a href="./README.pt-BR.md">Português (BR)</a>
+
+I build tools for my daily workflow and work on projects at **[Aspas&nbsp;Labs](https://aspaslabs.com)**.<br>
 I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 **[hory.one](https://hory.one)** &nbsp;·&nbsp; [GitHub](https://github.com/horizzon3507) &nbsp;·&nbsp; [X](https://x.com/horizzon3507) &nbsp;·&nbsp; [Discord](https://discord.com/users/1011380383801155614)
 
-`Rust` `TypeScript` `JavaScript` `Web` `Node.js` `Bun`<br>
-`Linux` `Tauri` `Electron` `Codex` `Cursor` `Devin`
+`Web`&nbsp;`JavaScript`&nbsp;`TypeScript` `Rust`&nbsp;`Node.js`&nbsp;`Bun`<br>
+`Linux`&nbsp;`Tauri`&nbsp;`Electron` `Codex`&nbsp;`Cursor`&nbsp;`Devin`
 
 </div>
 
@@ -17,7 +19,7 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 <details open>
 <summary><strong>Featured on Fluxer</strong></summary>
 
-<img src="ace-emoji.png" width="18" align="middle" alt=""> &nbsp;**[ace](https://github.com/horizzon3507/ace)** · Moderate a server and look up members with a bot that uses your own prefix
+<img src="ace-emoji.png" width="18" align="middle" alt=""> &nbsp;**[ace](https://github.com/horizzon3507/ace)** · Moderate servers and look up member profiles
 
 <img src="fluboard-favicon.svg" width="18" align="middle" alt=""> &nbsp;**[fluboard](https://fluboard.site)** · Find Brazilian communities and bots
 
@@ -101,6 +103,6 @@ I like old desktop UIs, liminal spaces and too many terminal tabs.
 
 <div align="center">
 
-[The Stupid Team](https://thestupid.team) · [Aspas Labs](https://github.com/aspas-labs) · [Firefly Labs](https://github.com/fireflylabss) · [Leafole Labs](https://github.com/Leafole-Labs) · [Aency](https://github.com/aencyorganization) · [Basecase Labs](https://github.com/Basecase-Labs) · [Blink Team](https://github.com/BlinkOSTeam)
+[The&nbsp;Stupid&nbsp;Team](https://thestupid.team) · [Aspas&nbsp;Labs](https://github.com/aspas-labs) · [Firefly&nbsp;Labs](https://github.com/fireflylabss) · [Leafole&nbsp;Labs](https://github.com/Leafole-Labs) · [Aency](https://github.com/aencyorganization) · [Basecase&nbsp;Labs](https://github.com/Basecase-Labs) · [Blink&nbsp;Team](https://github.com/BlinkOSTeam)
 
 </div>
