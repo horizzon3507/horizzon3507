@@ -76,7 +76,8 @@ I build modern solutions to everyday problems and love the command line.
 
 <picture>
   <source media="(max-width: 799px)" srcset="assets/transparent.svg" width="1" height="1">
-  <source media="(max-width: 929px)" srcset="assets/transparent.svg" width="40" height="390">
+  <source media="(max-width: 869px)" srcset="assets/transparent.svg" width="40" height="390">
+  <source media="(max-width: 929px)" srcset="assets/divider-vertical.svg" width="40" height="390">
   <img src="assets/divider-vertical.svg" width="100" height="390" align="left" alt="">
 </picture>
 
