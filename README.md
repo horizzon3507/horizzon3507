@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="70%">
-      <a href="https://github.com/horizzon3507" title="Follow @horizzon3507 on GitHub"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" align="middle" alt="@horizzon3507"></a> <a href="https://ko-fi.com/Y2F22A3045"><img src="https://ko-fi.com/img/githubbutton_sm.svg" width="86" align="middle" alt="Ko-fi"></a>
+      <a href="https://github.com/horizzon3507" title="Follow @horizzon3507 on GitHub"><img src="https://img.shields.io/badge/@horizzon3507-272323?style=flat-square&amp;logo=github&amp;logoColor=ff743c" align="middle" alt="@horizzon3507"></a> <a href="https://ko-fi.com/Y2F22A3045"><img src="https://ko-fi.com/img/githubbutton_sm.svg" width="150" align="middle" alt="Ko-fi"></a>
     </td>
     <td width="30%" align="right">
       <div align="right"><a href="./README.md" title="English"><img src="assets/lang/en-active.svg" width="36" height="24" alt="EN" align="middle"></a><a href="./README.pt-BR.md" title="Português"><img src="assets/lang/pt.svg" width="36" height="24" alt="PT" align="middle"></a></div>
@@ -23,7 +23,7 @@ I build modern solutions to everyday problems and love the command line.
 
 <a href="https://fluxer.com/users/1473035660161241245"><img src="assets/fluxer.svg" alt="Fluxer"></a>
 <a href="https://x.com/horizzon3507"><img src="assets/twitter.svg" alt="Twitter"></a>
-<a href="https://hory.one" title="Website"><img src="assets/hory.svg" alt="Website"></a>
+<a href="https://hory.one" title="Website"><img src="assets/website.svg" alt="Website"></a>
 <a href="https://www.tiktok.com/@horyhours"><img src="assets/tiktok.svg" alt="TikTok"></a>
 <a href="https://discord.com/users/1011380383801155614"><img src="https://img.shields.io/badge/Discord-272323?style=flat-square&amp;logo=discord&amp;logoColor=ff743c" width="84" height="24" alt="Discord"></a>
 
@@ -175,9 +175,9 @@ I build modern solutions to everyday problems and love the command line.
 
 <table align="left">
   <tr><th width="360" align="left">Unofficial AUR packages</th></tr>
-  <tr><td height="66"><a href="https://aur.archlinux.org/packages/synara"><img src="assets/contributions/synara.png" width="18" height="18" align="middle" alt=""> <strong>synara-aur</strong></a><br><a href="https://trysynara.com">Synara</a> AppImage</td></tr>
-  <tr><td height="88"><a href="https://aur.archlinux.org/packages/fluxter"><img src="assets/fluxer.svg" width="18" height="18" align="middle" alt=""> <strong>fluxter-aur</strong></a><br><a href="https://github.com/AIVirtuoso/fluxter">Fluxter</a>, a terminal client for Fluxer</td></tr>
-  <tr><td height="66"><a href="https://aur.archlinux.org/packages/tardigrade"><img src="assets/aur/tardigrade.png" width="18" height="18" align="middle" alt=""> <strong>tardigrade-aur</strong></a><br><a href="https://github.com/smoothyy3/tardigrade">Tardigrade</a>, a self-healing terminal creature</td></tr>
+  <tr><td height="66"><a href="https://aur.archlinux.org/packages/synara"><img src="assets/aur/archlinux.svg" width="18" height="18" align="middle" alt="Arch Linux"> <strong>synara-aur</strong></a><br><a href="https://trysynara.com">Synara</a> AppImage</td></tr>
+  <tr><td height="88"><a href="https://aur.archlinux.org/packages/fluxter"><img src="assets/aur/archlinux.svg" width="18" height="18" align="middle" alt="Arch Linux"> <strong>fluxter-aur</strong></a><br><a href="https://github.com/AIVirtuoso/fluxter">Fluxter</a>, a terminal client for Fluxer</td></tr>
+  <tr><td height="66"><a href="https://aur.archlinux.org/packages/tardigrade"><img src="assets/aur/archlinux.svg" width="18" height="18" align="middle" alt="Arch Linux"> <strong>tardigrade-aur</strong></a><br><a href="https://github.com/smoothyy3/tardigrade">Tardigrade</a>, a self-healing terminal creature</td></tr>
 </table>
 
 <br clear="both">
