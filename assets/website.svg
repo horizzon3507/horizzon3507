@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="24" viewBox="0 0 95 24">
+  <title>Website</title>
+  <rect width="95" height="24" fill="#c6420a"/>
+  <g transform="translate(4 2) scale(.3125)" fill="none" stroke="#fff6f0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="25"/>
+    <path d="M7 32h50M32 7c8 7 12 15 12 25s-4 18-12 25M32 7c-8 7-12 15-12 25s4 18 12 25"/>
+  </g>
+  <text x="27" y="16.2" font-family="Verdana, sans-serif" font-size="12" fill="#fff6f0">Website</text>
+</svg>

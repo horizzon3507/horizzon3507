@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="28" viewBox="0 0 42 28">
+  <title>Português</title>
+  <style>
+    path { fill: #e9eaed }
+    text { fill: #271608 }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #30333a }
+    }
+  </style>
+  <path d="M0 0H36Q42 0 42 6V22Q42 28 36 28H0Z"/>
+  <rect x="2" y="2" width="38" height="24" rx="4" fill="#ff802f"/>
+  <text x="21" y="18.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PT</text>
+</svg>
